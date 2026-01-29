@@ -21,7 +21,7 @@
         </nav>
     </header>
 
-    <section class="hero">
+    <section class="Home" id="Home">
         <div class="container">
             <div class="hero-content">
                 <h1 class="hero-title">Freshly Baked <br> Happiness</h1>
@@ -37,7 +37,7 @@
             </div>
         </div>
     </section>
-    <section class="about-section">
+    <section class="About" id="About">
     <div class="about-header">
         <h2 class="script-title">Our Sweet Story</h2>
         <p class="tagline">Baking with passion since 2015</p>
@@ -69,7 +69,7 @@
         </div>
     </div>
 </section>
-<section class="menu-section">
+<section class="menu-section" id="Menu">
     <div class="menu-header">
         <h2 class="script-title">Our Sweet Menu</h2>
         <p class="menu-subtitle">Delicious treats made fresh daily</p>
@@ -83,10 +83,10 @@
             <div class="card-body">
                 <h3>Cakes</h3>
                 <p>From classic chocolate to exotic fruit flavors, our cakes are perfect for celebrations.</p>
-                <div class="card-footer">
-                    <span class="price">From $24</span>
-                    <span class="icon">🎂</span>
-                </div>
+                <button class="add-cart-btn" onclick="openCartModal('Cookies', 1.5)">
+   Order Now🛒
+</button>
+
             </div>
         </div>
 
@@ -97,10 +97,10 @@
             <div class="card-body">
                 <h3>Cupcakes</h3>
                 <p>Moist, flavorful cupcakes with creamy frosting and delightful toppings. Available in dozens.</p>
-                <div class="card-footer">
-                    <span class="price">From $3.5 each</span>
-                    <span class="icon">🧁</span>
-                </div>
+               <button class="add-cart-btn" onclick="openCartModal('Cookies', 1.5)">
+  Order Now🛒
+</button>
+
             </div>
         </div>
 
@@ -111,10 +111,9 @@
             <div class="card-body">
                 <h3>Pastries</h3>
                 <p>Flaky croissants, buttery danishes, and sweet turnovers baked fresh every morning.</p>
-                <div class="card-footer">
-                    <span class="price">From $2.8</span>
-                    <span class="icon">🥐</span>
-                </div>
+                 <button class="add-cart-btn" onclick="openCartModal('Cookies', 1.5)">
+  Order Now🛒
+</button>
             </div>
         </div>
 
@@ -125,10 +124,9 @@
             <div class="card-body">
                 <h3>Cookies</h3>
                 <p>Soft, chewy cookies in classic and creative flavors. Perfect with coffee or as a snack.</p>
-                <div class="card-footer">
-                    <span class="price">From $1.5</span>
-                    <span class="icon">🍪</span>
-                </div>
+                 <button class="add-cart-btn" onclick="openCartModal('Cookies', 1.5)">
+  Order Now🛒
+</button>
             </div>
         </div>
 
@@ -139,10 +137,9 @@
             <div class="card-body">
                 <h3>Custom Cakes</h3>
                 <p>Dreaming of a special cake? Our talented bakers create custom designs for weddings.</p>
-                <div class="card-footer">
-                    <span class="price">From $45</span>
-                    <span class="icon">🥧</span>
-                </div>
+                 <button class="add-cart-btn" onclick="openCartModal('Cookies', 1.5)">
+  Order Now🛒
+</button>
             </div>
         </div>
 
@@ -153,15 +150,31 @@
             <div class="card-body">
                 <h3>Desserts</h3>
                 <p>Indulgent tiramisu, creamy cheesecakes, fruit tarts, and other delightful treats.</p>
-                <div class="card-footer">
-                    <span class="price">From $6.5</span>
-                    <span class="icon">🍮</span>
-                </div>
+               <button class="add-cart-btn" onclick="openCartModal('Cookies', 1.5)">
+  Order Now🛒
+</button>
             </div>
         </div>
     </div>
 </section>
-<section class="contact-section" id="contact">
+<script>
+function openCartModal(name, price){
+  document.getElementById("cartModal").style.display = "flex";
+  document.getElementById("productName").innerText = name;
+  document.getElementById("productPrice").innerText = price;
+}
+
+function closeCartModal(){
+  document.getElementById("cartModal").style.display = "none";
+}
+
+function addToCart(){
+  alert("Product added to cart ✅");
+  closeCartModal();
+}
+</script>
+
+<section class="contact-section" id="Contact">
     <div class="contact-header">
         <h2 class="script-title">Get in Touch</h2>
         <p class="tagline">We'd love to hear from you</p>
@@ -242,5 +255,20 @@
         <p class="copyright">© 2026 CAKLORA Bakery. All rights reserved.</p>
     </div>
 </footer>
+<div class="cart-modal" id="cartModal">
+  <div class="cart-box">
+    <h2 id="productName"></h2>
+    <p>Price: Pkr 2200<span id="productPrice"></span></p>
+
+    <label>Quantity</label>
+    <input type="number" value="1" min="1">
+
+    <div class="actions">
+      <button onclick="addToCart()">Add to Cart</button>
+      <button class="close" onclick="closeCartModal()">Cancel</button>
+    </div>
+  </div>
+</div>
+
 </body>
 </html>

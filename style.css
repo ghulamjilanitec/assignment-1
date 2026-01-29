@@ -14,7 +14,7 @@
 .logo {
     font-family: 'Playball', cursive;
     font-size: 25px;
-    color: #A6736D;
+    color: #d19dc0;
     font-weight: bold;
 }
 .nav-links {
@@ -30,12 +30,11 @@
     font-size: 15px;
     font-weight: bold;
 }
-.hero {
+.Home {
     padding: 50px 8%;
     min-height: 90vh;
     display: flex;
     align-items: center;
-    background-color: #fdf0ed;
 }
 .container {
     display: flex;
@@ -85,7 +84,7 @@
     max-width: 500px;
     border-radius: 30px;
 }
-.about-section {
+.About{
     padding: 80px 8%;
     background-color: #ffffff; 
 }
@@ -157,7 +156,7 @@
 }
 .menu-card {
     background: #ffffff;
-    border-radius: 25px;
+    border-radius: 35px;
     overflow: hidden;
     box-shadow: 0 10px 30px rgba(166, 115, 109, 0.1);
     transition: transform 0.3s ease, box-shadow 0.3s ease;
@@ -284,7 +283,7 @@
 }
 .contact-section {
     padding: 80px 8%;
-    background-color: #fdf0ed;
+   
 }
 
 .contact-header {
@@ -446,4 +445,91 @@
     opacity: 0.7;
     font-weight: 300;
     letter-spacing: 0.5px;
+}
+.add-cart-btn{
+  position:absolute;
+  bottom:20px;
+  right:20px;
+  border:none;
+  background:#d45d99;
+  border-radius:50%;
+  padding:10px;
+  cursor:pointer;
+  box-shadow:0 4px 10px rgba(0,0,0,0.15);
+}
+
+.cart-modal{
+  display:none;
+  position:fixed;
+  top:0;
+  left:0;
+  width:100%;
+  height:100%;
+  background:rgba(0,0,0,0.4);
+  justify-content:center;
+  align-items:center;
+}
+
+.cart-box{
+  background:hsl(78, 55%, 91%);
+  padding:25px;
+  border-radius:16px;
+  width:320px;
+}
+
+.actions{
+  display:flex;
+  gap:10px;
+  margin-top:15px;
+}
+
+.actions button{
+  flex:1;
+  padding:10px;
+  border:none;
+  border-radius:8px;
+.add-cart-btn{
+  position:absolute;
+  bottom:20px;
+  right:20px;
+  border:none;
+  background:#fff;
+  border-radius:50%;
+  padding:10px;
+  cursor:pointer;
+  box-shadow:0 4px 10px rgba(0,0,0,0.15);
+}
+
+.cart-modal{
+  display:none;
+  position:fixed;
+  top:0;
+  left:0;
+  width:100%;
+  height:100%;
+  background:rgba(0,0,0,0.4);
+  justify-content:center;
+  align-items:center;
+}
+
+.cart-box{
+  background:#fff;
+  padding:25px;
+  border-radius:16px;
+  width:320px;
+}
+
+.actions{
+  display:flex;
+  gap:10px;
+  margin-top:15px;
+}
+
+.actions button{
+  flex:1;
+  padding:10px;
+  border:none;
+  border-radius:8px;
+  cursor: pointer;
+}
 }
